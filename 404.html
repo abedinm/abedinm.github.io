@@ -8,10 +8,13 @@
 <meta name="theme-color" content="#f3eed9" />
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14130f" />
 
-<link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
-<link rel="alternate icon" type="image/png" href="./assets/favicon-32.png" />
-<link rel="stylesheet" href="./assets/fonts/fonts.css" />
-<link rel="stylesheet" href="./style.css" />
+<!-- Root-absolute paths on purpose: GitHub Pages serves this file at whatever
+     missing URL was requested (e.g. /work/typo.html), so "./" would resolve
+     against that folder and the page would load unstyled. -->
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+<link rel="alternate icon" type="image/png" href="/assets/favicon-32.png" />
+<link rel="stylesheet" href="/assets/fonts/fonts.css" />
+<link rel="stylesheet" href="/style.css" />
 <script>
   (function(){try{var t=localStorage.getItem('abedin-theme')||
     (matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
@@ -27,7 +30,7 @@
 <div class="grain" aria-hidden="true"></div>
 
 <header class="nav" role="banner">
-  <a href="./" class="logo">
+  <a href="/" class="logo">
     <span class="logo-mark"></span>
     <span class="logo-text">Abedin&nbsp;M.</span>
   </a>
@@ -40,11 +43,11 @@
   <p id="err-msg">It happens. Pages move, links die, the internet forgets. <em>I haven't.</em></p>
   <div class="err-suggest" id="err-suggest" hidden>
     <span class="err-suggest-label">Did you mean:</span>
-    <a class="err-suggest-link" id="err-suggest-link" href="./">—</a>
+    <a class="err-suggest-link" id="err-suggest-link" href="/">—</a>
   </div>
   <div class="err-actions">
-    <a href="./" class="err-back">← Back to start</a>
-    <a href="./#work" class="err-back err-back--ghost">See selected work →</a>
+    <a href="/" class="err-back">← Back to start</a>
+    <a href="/#work" class="err-back err-back--ghost">See selected work →</a>
   </div>
   <p class="errpage-note">
     If you got here via a link I gave you, that's on me — <a href="mailto:abedinminhazul12@gmail.com?subject=Broken%20link%20on%20abedinm.github.io&amp;body=I%20landed%20on%20a%20404%20page%20at%3A%0A%0A">tell me where</a>.
@@ -113,7 +116,7 @@
       zero.style.transform = `rotate(${count * 60}deg) scale(${1 + count * 0.05})`;
       zero.style.transition = 'transform 0.2s ease';
       if (count >= 10) {
-        counter.innerHTML = '<strong style="color:var(--green-deep)">✓ Unlocked: nothing.</strong> But you tried. Respect. <a href="./" style="color:var(--orange);">Go home.</a>';
+        counter.innerHTML = '<strong style="color:var(--green-deep)">✓ Unlocked: nothing.</strong> But you tried. Respect. <a href="/" style="color:var(--orange);">Go home.</a>';
         zero.style.color = '#65d57a';
         // Confetti via emoji
         for (let i = 0; i < 30; i++) {
