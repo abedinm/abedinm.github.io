@@ -1,4 +1,4 @@
-const CACHE = 'abedin-v43';
+const CACHE = 'abedin-v44';
 const PRECACHE = [
   '/',
   '/index.html',
