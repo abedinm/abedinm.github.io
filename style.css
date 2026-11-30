@@ -1766,6 +1766,8 @@ html[data-theme="dark"] .cmdk-trigger:hover { background: rgba(243, 238, 217, 0.
   font-weight: 500;
 }
 @media (max-width: 640px) { .cmdk-trigger { display: none; } }
+/* Music toggle: same treatment, or the phone nav wraps "Open now" onto two lines */
+@media (max-width: 640px) { .nav-music { display: none; } }
 
 #cmdk-backdrop {
   position: fixed; inset: 0; z-index: 9998;
