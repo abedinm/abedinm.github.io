@@ -893,17 +893,27 @@
       lfo.start(); oscs.push(lfo);
       gain.gain.setValueAtTime(0, ac.currentTime);
       gain.gain.linearRampToValueAtTime(0.55, ac.currentTime + 2);
-      if (liveMusic) liveMusic.innerHTML = '<em>Cm9</em> · ambient pad · playing';
+      setLiveMusic('<em>Cm9</em> · ambient pad · playing');
+    }
+    // Swap the footer "Now playing" label without wiping the bar
+    // visualizer that the delight layer appends into the same cell.
+    function setLiveMusic(html) {
+      if (!liveMusic) return;
+      const viz = liveMusic.querySelector('.audio-viz');
+      liveMusic.innerHTML = html;
+      if (viz) liveMusic.appendChild(viz);
     }
     function stopMusic() {
       if (!ac) return;
       const t = ac.currentTime;
       gain.gain.linearRampToValueAtTime(0, t + 1.2);
       setTimeout(() => { oscs.forEach(o => { try { o.stop(); } catch (e) {} }); ac.close(); ac = null; oscs = []; }, 1400);
-      if (liveMusic) liveMusic.innerHTML = '<em>Lo-fi</em> · ambient pad';
+      setLiveMusic('<em>Off</em> · ambient pad');
     }
     musicBtn.addEventListener('click', () => {
-      if (musicBtn.classList.toggle('playing')) { musicBtn.title = 'Mute'; startMusic(); }
+      const playing = musicBtn.classList.toggle('playing');
+      musicBtn.setAttribute('aria-pressed', String(playing));
+      if (playing) { musicBtn.title = 'Mute'; startMusic(); }
       else { musicBtn.title = 'Turn on the music'; stopMusic(); }
     });
   }
