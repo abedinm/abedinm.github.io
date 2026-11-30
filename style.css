@@ -295,7 +295,7 @@ html[data-theme="dark"] .nav {
   border: 1px solid var(--cream-line-strong);
   display: grid; place-items: center;
   color: var(--ink);
-  cursor: none;
+  cursor: pointer;
   position: relative;
   transition: background 0.2s ease, border-color 0.2s ease;
 }
@@ -346,7 +346,7 @@ html[data-theme="dark"] .nav {
   flex-direction: column; justify-content: center; align-items: center;
   width: 38px; height: 38px; gap: 5px;
   background: transparent; border: 1px solid var(--cream-line-strong);
-  border-radius: 50%; cursor: none;
+  border-radius: 50%; cursor: pointer;
   transition: background 0.2s ease, border-color 0.2s ease;
 }
 .nav-hamburger:hover { background: var(--ink); border-color: var(--ink); }
@@ -672,7 +672,7 @@ html, body { overflow-x: hidden; }   /* belt-and-suspenders against rogue overfl
               border-color 0.25s ease;
   position: relative;
   overflow: hidden;
-  cursor: none;
+  cursor: pointer;
 }
 .service-card-expand {
   max-height: 0;
@@ -737,7 +737,7 @@ html, body { overflow-x: hidden; }   /* belt-and-suspenders against rogue overfl
 .service-card:nth-child(3):hover .service-expand-icon { background: var(--cream); color: var(--ink); }
 
 /* Process steps — click to expand */
-.process-step { cursor: none; }
+.process-step { cursor: pointer; }
 .process-step-detail {
   max-height: 0; overflow: hidden; opacity: 0;
   transition: max-height 0.45s cubic-bezier(.2,.7,.2,1), opacity 0.3s ease, margin-top 0.3s ease;
@@ -764,7 +764,7 @@ html, body { overflow-x: hidden; }   /* belt-and-suspenders against rogue overfl
 .process-step.open .process-step-toggle { transform: rotate(45deg); background: var(--orange); border-color: var(--orange); color: var(--ink); }
 
 /* Believe — click to reveal more */
-.believe-list li { cursor: none; position: relative; }
+.believe-list li { cursor: pointer; position: relative; }
 .believe-list .believe-aside {
   display: block;
   max-height: 0; overflow: hidden;
@@ -786,7 +786,7 @@ html, body { overflow-x: hidden; }   /* belt-and-suspenders against rogue overfl
 }
 
 /* Locations — click to expand timezone */
-.location { cursor: none; }
+.location { cursor: pointer; }
 .location-detail {
   max-height: 0; overflow: hidden;
   opacity: 0;
@@ -812,7 +812,7 @@ html, body { overflow-x: hidden; }   /* belt-and-suspenders against rogue overfl
 
 /* About stats — click to show breakdown */
 .about-stat {
-  cursor: none;
+  cursor: pointer;
   padding: 8px;
   border-radius: 10px;
   transition: background 0.2s ease;
@@ -833,7 +833,7 @@ html, body { overflow-x: hidden; }   /* belt-and-suspenders against rogue overfl
 }
 
 /* Now items — clickable */
-.now-list li { cursor: none; transition: padding 0.25s ease, color 0.2s ease; }
+.now-list li { cursor: pointer; transition: padding 0.25s ease, color 0.2s ease; }
 .now-list li:hover { padding-left: 14px; color: var(--orange); }
 .now-list li:hover::before { color: var(--ink); }
 .service-card:hover {
@@ -904,7 +904,7 @@ html, body { overflow-x: hidden; }   /* belt-and-suspenders against rogue overfl
   border-radius: 99px;
   font-family: var(--sans); font-size: 12px; font-weight: 500;
   color: var(--ink);
-  cursor: none;
+  cursor: pointer;
   transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
 }
 .service-examples .pill:hover {
@@ -917,7 +917,7 @@ html, body { overflow-x: hidden; }   /* belt-and-suspenders against rogue overfl
   background: var(--ink); color: var(--cream);
   border-radius: 99px;
   font-family: var(--sans); font-size: 13px; font-weight: 500;
-  cursor: none;
+  cursor: pointer;
   transition: background 0.2s ease, transform 0.2s ease;
   align-self: flex-start;
 }
@@ -1050,7 +1050,7 @@ html[data-theme="dark"] .process-step:hover { background: rgba(243, 238, 217, 0.
   padding: 6px 14px; border-radius: 99px;
   border: 1px solid var(--dark-line-strong);
   background: transparent; color: var(--on-dark-muted);
-  cursor: none; transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  cursor: pointer; transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 .work-filter-btn:hover,
 .work-filter-btn.active {
@@ -1427,7 +1427,7 @@ html[data-theme="dark"] .process-step:hover { background: rgba(243, 238, 217, 0.
 .faq-item {
   border-top: 1px solid var(--cream-line-strong);
   padding: 24px 0;
-  cursor: none;
+  cursor: pointer;
 }
 .faq-item:last-child { border-bottom: 1px solid var(--cream-line-strong); }
 /* Button reset for the FAQ disclosure — keeps the existing styling intact
@@ -1734,7 +1734,7 @@ html.static #loader { display: none; }
   border: 1px solid var(--cream-line-strong);
   display: grid; place-items: center;
   color: var(--ink);
-  cursor: none;
+  cursor: pointer;
   transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
   position: relative; overflow: hidden;
 }
@@ -1753,7 +1753,7 @@ html[data-theme="dark"] .nav-theme .moon { display: block; }
   background: transparent;
   border: 1px solid var(--cream-line-strong);
   font-family: var(--sans); font-size: 12px; color: var(--ink-muted);
-  cursor: none;
+  cursor: pointer;
   transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 .cmdk-trigger:hover { background: var(--cream-warm); color: var(--ink); border-color: var(--ink); }
@@ -1821,7 +1821,7 @@ html[data-theme="dark"] .cmdk-trigger:hover { background: rgba(243, 238, 217, 0.
   display: flex; align-items: center; gap: 12px;
   padding: 10px 14px;
   border-radius: 10px;
-  cursor: none;
+  cursor: pointer;
   transition: background 0.1s ease;
 }
 .cmdk-item:hover, .cmdk-item.active {
@@ -2132,7 +2132,7 @@ html[data-theme="dark"] .hero-disc { mix-blend-mode: screen; opacity: 0.55; }
   border-radius: 99px;
   font-family: var(--sans); font-weight: 600; font-size: 16px;
   transition: transform 0.2s ease, background 0.2s ease;
-  cursor: none;
+  cursor: pointer;
 }
 .book-btn:hover { background: var(--green); }
 
@@ -2210,7 +2210,7 @@ html[data-theme="dark"] .hero-disc { mix-blend-mode: screen; opacity: 0.55; }
 @keyframes confetti-fall { to { transform: translateY(110vh) rotate(720deg); opacity: 0; } }
 
 /* ===== Sticker custom-button extension =================== */
-button.sticker { cursor: none; font-family: inherit; }
+button.sticker { cursor: pointer; font-family: inherit; }
 
 /* ===== Code blocks in case study ======================== */
 pre, code { font-family: var(--mono); }
@@ -2425,7 +2425,7 @@ pre, code { font-family: var(--mono); }
   border: 0; border-radius: 10px;
   background: var(--ink); color: var(--cream);
   font-family: var(--mono); font-size: 16px; font-weight: 600;
-  cursor: none;
+  cursor: pointer;
   transition: background 0.2s ease;
 }
 .lab-lb-send:hover { background: var(--orange-deep); }
@@ -2440,7 +2440,7 @@ pre, code { font-family: var(--mono); }
   border-radius: 10px;
   font-family: var(--sans); font-size: 12px; font-weight: 500;
   color: var(--ink);
-  cursor: none;
+  cursor: pointer;
   transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
   text-align: center;
 }
@@ -2495,7 +2495,7 @@ pre, code { font-family: var(--mono); }
   background: transparent; border: 0;
   color: var(--ink-muted);
   border-radius: 99px;
-  cursor: none;
+  cursor: pointer;
   text-transform: uppercase; letter-spacing: 0.06em;
   transition: background 0.2s ease, color 0.2s ease;
 }
@@ -2505,7 +2505,7 @@ pre, code { font-family: var(--mono); }
   width: 28px; height: 28px;
   border-radius: 8px;
   border: 2px solid transparent;
-  cursor: none;
+  cursor: pointer;
   transition: transform 0.15s ease, border-color 0.2s ease;
   /* Expand touch target to 44px without changing visual size */
   position: relative;
@@ -2527,7 +2527,7 @@ pre, code { font-family: var(--mono); }
   border-radius: 10px;
   font-family: var(--sans); font-size: 13px;
   color: var(--ink);
-  cursor: none;
+  cursor: pointer;
   text-align: left;
   transition: background 0.2s ease, border-color 0.2s ease;
 }
@@ -2608,7 +2608,7 @@ pre, code { font-family: var(--mono); }
   padding: 12px 0;
   border-bottom: 1px solid var(--dark-line);
   transition: color 0.3s ease, padding-left 0.3s ease;
-  cursor: none;
+  cursor: pointer;
 }
 .believe-list li:last-child { border-bottom: 0; }
 .believe-list li:hover { color: var(--orange); padding-left: 14px; }
