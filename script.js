@@ -415,6 +415,16 @@
     cursor.style.display = 'none';
     document.body.style.cursor = 'auto';
     document.documentElement.style.cursor = 'auto';
+  } else if (cursor) {
+    // style.css hides the OS cursor only under html.custom-cursor-on, so
+    // without this class the opted-in custom cursor showed next to the
+    // system one. Match the CSS that hides .cursor at <=900px, so narrow
+    // windows never end up with no cursor at all.
+    const wide = window.matchMedia('(min-width: 901px)');
+    const syncCursorClass = () =>
+      document.documentElement.classList.toggle('custom-cursor-on', wide.matches);
+    syncCursorClass();
+    wide.addEventListener?.('change', syncCursorClass);
   }
   // Colophon toggle — default state is system cursor ON (i.e. custom OFF).
   // Click to flip on the custom cursor + persist; click again to flip off.
